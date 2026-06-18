@@ -1,14 +1,12 @@
 # End-to-End AI Capstone Assistant
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
-![Tests](https://img.shields.io/github/actions/workflow/status/<your-username>/<repo>/tests.yml?branch=main&label=tests)
+![Tests](https://img.shields.io/github/actions/workflow/status/<zoyamahveen>/<repo>/tests.yml?branch=main&label=tests)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![OpenCV](https://img.shields.io/badge/vision-OpenCV%20%2B%20LBPH-orange)
 
 > A small but complete AI pipeline that **looks at you, recognizes who you are, listens to what you say, and safely does something about it.**
 > Built as an internship capstone to demonstrate modular system design across three classic AI sub-fields -- computer vision, dialog/NLU, and safe automation -- glued together into one working product, not three disconnected scripts.
-
-> **Replace `<your-username>/<repo>` above and throughout this README with your actual GitHub path once you push this.**
 
 ---
 
@@ -83,7 +81,7 @@ ai-capstone-assistant/
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-username>/<repo>.git
+git clone https://github.com/zoyamahveen/ai-capstone-assistant.git
 cd ai-capstone-assistant
 
 # Option A: one-line setup
@@ -105,7 +103,7 @@ python demo.py
 python cli.py
 
 # 3. Real camera, full identity recognition
-python cli.py --enroll "YourName"     # one-time: capture ~20 face samples
+python cli.py --enroll ZoyaMahveen     # one-time: capture ~20 face samples
 python cli.py                          # now authenticates AS you, by name
 
 # 4. Bonus minimal GUI (requires tkinter -- see note below)
@@ -143,7 +141,7 @@ Anything that doesn't match a rule falls through to a friendly "I didn't underst
 
 **Tier 1 -- Detection (always available).** Uses OpenCV's bundled Haar cascade (`haarcascade_frontalface_default.xml` -- ships inside `opencv-python`, no download needed) to confirm *a* face is present in front of the camera. This is the fallback used until at least one identity has been enrolled.
 
-**Tier 2 -- Recognition (after enrollment).** `cli.py --enroll "Name"` captures ~20 grayscale face crops and saves them to `data/enrollment/`. On the next authentication attempt, an LBPH (`cv2.face.LBPHFaceRecognizer_create`) model is trained on the fly from every enrolled sample and used to predict *whose* face is in frame, accepting a match below a configurable confidence threshold (lower LBPH distance = better match; default `75.0`, tunable via `FaceAuthenticator.authenticate(threshold=...)`).
+**Tier 2 -- Recognition (after enrollment).** `cli.py --enroll ZoyaMahveen` captures ~20 grayscale face crops and saves them to `data/enrollment/`. On the next authentication attempt, an LBPH (`cv2.face.LBPHFaceRecognizer_create`) model is trained on the fly from every enrolled sample and used to predict *whose* face is in frame, accepting a match below a configurable confidence threshold (lower LBPH distance = better match; default `75.0`, tunable via `FaceAuthenticator.authenticate(threshold=...)`).
 
 **`--simulate` mode.** Every entry point accepts `--simulate`, which skips real camera/microphone access entirely and returns a synthetic success so the rest of the pipeline can be exercised, demoed, and tested without hardware. This is documented explicitly as a **demo/testing convenience, not a security bypass** -- it is never silently enabled, and the resulting transcripts always label themselves "(simulated)".
 
@@ -268,7 +266,7 @@ The "search" and "open notepad" lines fail gracefully here because the machine t
 
 MIT -- see [LICENSE](LICENSE).
 
-## Author
+## Zoya Mahveen
 
-`<Your Name>` -- built as an end-to-end AI capstone project.
+Zoya Mahveen -- built as an end-to-end AI capstone project.
 Feel free to open issues or PRs if you extend this for your own use.
