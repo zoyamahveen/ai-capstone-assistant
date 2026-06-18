@@ -175,7 +175,7 @@ python -m unittest discover -v -s tests
 - Command executor: safe arithmetic evaluation, **and a dedicated test confirming an injection-style string cannot escape the sandboxed evaluator**, whitelist enforcement for `open_app`, and personalized response text.
 - Face auth: cascade loading, zero-face detection on blank frames, and simulate-mode authentication without any camera hardware.
 
-CI runs this same suite (plus `demo.py` as a smoke test) on every push via `.github/workflows/tests.yml`.
+CI runs this same suite (plus `demo.py` as a smoke test) on every push via ` zoyamahveen/ai-capstone-assistant`.
 
 ---
 
