@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs generated at runtime
+session.log
+*.log
+
+# Enrolled face images (biometric data -- never commit real faces)
+data/enrollment/*.png
+!data/enrollment/.gitkeep
+
+# Screenshots taken via the "take a screenshot" command
+screenshot_*.png
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/

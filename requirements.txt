@@ -1,0 +1,4 @@
+# Core dependencies -- required for face detection/recognition and the CLI.
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0

@@ -1,0 +1,16 @@
+# Optional dependencies -- enable extra features but are NOT required for the
+# core pipeline (face auth + dialog + command execution) to run.
+#
+# Install with: pip install -r requirements-optional.txt
+#
+#   SpeechRecognition + PyAudio  -> enables `--voice` (speech-to-text input)
+#   pyttsx3                      -> enables `--speak` (offline text-to-speech)
+#   psutil                       -> richer "system info" command (CPU/battery)
+#
+# The app works perfectly well without any of these; it just falls back to
+# typed input/output and a smaller system-info report.
+
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.13
+pyttsx3>=2.90
+psutil>=5.9.0
